@@ -1,5 +1,30 @@
 Welcome to the Integral wiki!
 
+## Metode integral
+
+Untuk menghitung integral dari \(f(x) = x\) dengan batas dari \(x = 0\) hingga \(x = 1\), kita menggunakan rumus integral tentu:
+
+\[ \int_{0}^{1} x \, dx \]
+
+Kita harus mengintegrasikan \(f(x)\) terhadap variabel \(x\) dari batas bawah \(x = 0\) hingga batas atas \(x = 1\).
+
+Integral dari \(x\) terhadap \(x\) adalah:
+
+\[ \frac{x^2}{2} \]
+
+Jadi, integral dari \(f(x) = x\) dari \(x = 0\) hingga \(x = 1\) adalah:
+
+\[ \left[ \frac{x^2}{2} \right]_{0}^{1} \]
+
+\[ = \left( \frac{1^2}{2} \right) - \left( \frac{0^2}{2} \right) \]
+
+\[ = \left( \frac{1}{2} \right) - \left( \frac{0}{2} \right) \]
+
+\[ = \frac{1}{2} - 0 \]
+
+\[ = \frac{1}{2} \]
+
+Jadi, integral dari \(f(x) = x\) dari \(x = 0\) hingga \(x = 1\) adalah \( \frac{1}{2} \).
 
 
 ## Metode Riemann
