@@ -1,4 +1,9 @@
-Welcome to the Integral wiki!
+Integral terdiri dari beberapa jenis:
+1.
+2.
+
+
+
 
 ## Metode integral
 
